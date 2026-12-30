@@ -1,11 +1,16 @@
-with open('Codingal.txt', 'w') as file:
-    file.wite("Hi! I am Penguin and I am 1 year old.")
-    file.close()
+new_file = open('New_file.txt', 'x')
+new_file.close
 
-with open('Codingal.txt', 'r') as file:
-    data = file.readlines()
-    print("Words in ths file are...")
-    for line in data:
-        word = line.split()
-        print (Word)
-file.close()
+import os
+print("Checking if my_file exists or not")
+if os.path.exists("my_file.txt")
+else:
+    print("The file does not exist")
+
+my_file = open('my_file.txt', 'w')
+my_file.write("Hi! I am a Penguin and I am 1 year old.")
+my_file.close
+
+os.remove('Codingal.txt')
+
+os.rmdir('folder')
