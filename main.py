@@ -1,16 +1,14 @@
-new_file = open('New_file.txt', 'x')
-new_file.close
+outputFile = open('UpdatedFile.txt', 'w')
 
-import os
-print("Checking if my_file exists or not")
-if os.path.exists("my_file.txt")
-else:
-    print("The file does not exist")
+inputFile = open('ReapeatedFile.txt', 'r')
 
-my_file = open('my_file.txt', 'w')
-my_file.write("Hi! I am a Penguin and I am 1 year old.")
-my_file.close
+lines_seen_so_far = set()
+print("Eleminating dublicate lines...")
 
-os.remove('Codingal.txt')
+for line in inputFile:
+    if line not in lines_seen_so_far:
+        outputFile.write(line)
+        lines_seen_so_far.add(line)
 
-os.rmdir('folder')
+inputFile.close()
+outputFile.close()
